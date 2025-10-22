@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>softynk</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="keywords" content="Softynk, software agency, web design, app development, Bangladesh" />
+    <meta name="description"
+        content="Softynk builds fast, secure, and user-friendly digital products—websites, mobile apps, and custom software." />
+
+    <link rel="icon" href="img/favicon.ico" />
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#3F69AA', dark: '#222222' },
+                    fontFamily: { sans: ['Open Sans', 'ui-sans-serif', 'system-ui'] },
+                    boxShadow: { soft: '0 10px 30px rgba(0,0,0,0.08)' }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        html {
+            scroll-behavior: smooth
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none
+        }
+    </style>
+</head>
+
+<body class="font-sans text-[#666] bg-white">
+
+    <!-- Header -->
+    <header id="header" class="fixed inset-x-0 top-0 z-50 transition-all duration-300 bg-transparent">
+        <div class="mx-auto max-w-7xl px-4">
+            <div class="flex h-20 items-center justify-between">
+                <a href="#header-carousel" class="shrink-0">
+                    <h1 class="text-lg sm:text-2xl md:text-3xl font-extrabold tracking-widest text-white drop-shadow">
+                        ＳＯＦＴＹＮＫ</h1>
+                </a>
+
+                <nav class="hidden md:block">
+                    <ul class="flex items-center gap-8">
+                        <li><a href="#header-carousel"
+                                class="group relative uppercase text-sm font-semibold tracking-wider text-white hover:text-black">Home<span
+                                    class="absolute left-0 -bottom-1 h-0.5 w-full bg-black opacity-0 transition-opacity group-hover:opacity-100"></span></a>
+                        </li>
+                        <li><a href="#about"
+                                class="group relative uppercase text-sm font-semibold tracking-wider text-white hover:text-black">About
+                                Us<span
+                                    class="absolute left-0 -bottom-1 h-0.5 w-full bg-black opacity-0 transition-opacity group-hover:opacity-100"></span></a>
+                        </li>
+                        <li><a href="#services"
+                                class="group relative uppercase text-sm font-semibold tracking-wider text-white hover:text-black">Our
+                                Services<span
+                                    class="absolute left-0 -bottom-1 h-0.5 w-full bg-black opacity-0 transition-opacity group-hover:opacity-100"></span></a>
+                        </li>
+                        <li><a href="#portfolio"
+                                class="group relative uppercase text-sm font-semibold tracking-wider text-white hover:text-black">Our
+                                Portfolio<span
+                                    class="absolute left-0 -bottom-1 h-0.5 w-full bg-black opacity-0 transition-opacity group-hover:opacity-100"></span></a>
+                        </li>
+                        <li><a href="#contact"
+                                class="group relative uppercase text-sm font-semibold tracking-wider text-white hover:text-black">Contact
+                                Us<span
+                                    class="absolute left-0 -bottom-1 h-0.5 w-full bg-black opacity-0 transition-opacity group-hover:opacity-100"></span></a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <button id="menuBtn" class="md:hidden text-white text-2xl"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+
+        <div id="mobileNav"
+            class="fixed inset-0 bg-black/80 backdrop-blur-sm translate-x-full transition-transform md:hidden">
+            <div class="pt-24 px-6">
+                <ul class="space-y-4 text-center">
+                    <li><a href="#header-carousel" class="block py-3 text-white uppercase font-semibold tracking-wide"
+                            onclick="toggleMobile()">Home</a></li>
+                    <li><a href="#about" class="block py-3 text-white uppercase font-semibold tracking-wide"
+                            onclick="toggleMobile()">About Us</a></li>
+                    <li><a href="#services" class="block py-3 text-white uppercase font-semibold tracking-wide"
+                            onclick="toggleMobile()">Our Services</a></li>
+                    <li><a href="#portfolio" class="block py-3 text-white uppercase font-semibold tracking-wide"
+                            onclick="toggleMobile()">Our Portfolio</a></li>
+                    <li><a href="#contact" class="block py-3 text-white uppercase font-semibold tracking-wide"
+                            onclick="toggleMobile()">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="header-carousel" class="relative h-screen w-full bg-black">
+        <div id="heroTrack" class="h-full w-full overflow-hidden relative">
+            <div class="absolute inset-0 transition-opacity duration-700 opacity-100" data-slide="0">
+                <img src="img/slider-1.jpg" class="h-full w-full object-cover" alt="Website design hero" />
+                <div class="absolute inset-0 bg-primary/50"></div>
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="max-w-3xl text-center px-6">
+                        <h2 class="text-white text-4xl md:text-6xl font-extrabold tracking-wide mb-4">Web Design</h2>
+                        <p class="text-white/90 text-lg md:text-2xl mb-6">We craft fast, accessible websites that
+                            convert visitors into customers and tell your brand’s story clearly.</p>
+                        <a href="#services"
+                            class="inline-block rounded-full bg-white px-8 py-3 text-lg font-bold uppercase tracking-wide text-primary hover:bg-primary hover:text-white transition">Get
+                            Started</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="absolute inset-0 transition-opacity duration-700 opacity-0" data-slide="1" aria-hidden="true">
+                <img src="img/slider-2.jpg" class="h-full w-full object-cover" alt="Desktop app hero" />
+                <div class="absolute inset-0 bg-primary/50"></div>
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="max-w-3xl text-center px-6">
+                        <h2 class="text-white text-4xl md:text-6xl font-extrabold tracking-wide mb-4">Desktop
+                            Application</h2>
+                        <p class="text-white/90 text-lg md:text-2xl mb-6">From POS to dashboards, we build reliable
+                            desktop apps that streamline operations and scale with your business.</p>
+                        <a href="#services"
+                            class="inline-block rounded-full bg-white px-8 py-3 text-lg font-bold uppercase tracking-wide text-primary hover:bg-primary hover:text-white transition">Get
+                            Started</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="absolute inset-0 transition-opacity duration-700 opacity-0" data-slide="2" aria-hidden="true">
+                <img src="img/slider-3.jpg" class="h-full w-full object-cover" alt="Mobile app hero" />
+                <div class="absolute inset-0 bg-primary/50"></div>
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="max-w-3xl text-center px-6">
+                        <h2 class="text-white text-4xl md:text-6xl font-extrabold tracking-wide mb-4">Mobile Application
+                        </h2>
+                        <p class="text-white/90 text-lg md:text-2xl mb-6">Launch iOS/Android apps users love—secure
+                            auth, clean UI, and robust Firebase/Mongo backends included.</p>
+                        <a href="#services"
+                            class="inline-block rounded-full bg-white px-8 py-3 text-lg font-bold uppercase tracking-wide text-primary hover:bg-primary hover:text-white transition">Get
+                            Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button id="prevHero"
+            class="absolute left-0 top-1/2 -translate-y-1/2 p-4 text-2xl text-white bg-primary rounded-r-full">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button id="nextHero"
+            class="absolute right-0 top-1/2 -translate-y-1/2 p-4 text-2xl text-white bg-primary rounded-l-full">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3">
+            <button class="h-3 w-3 rounded-full border border-white data-[active=true]:bg-white" data-dot="0"></button>
+            <button class="h-3 w-3 rounded-full border border-white data-[active=true]:bg-white" data-dot="1"></button>
+            <button class="h-3 w-3 rounded-full border border-white data-[active=true]:bg-white" data-dot="2"></button>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="pt-16 md:pt-24 -mt-8">
+        <div class="mx-auto max-w-7xl px-4">
+            <div class="relative mx-auto mb-8 max-w-3xl text-center">
+                <h2 class="text-3xl md:text-[35px] font-bold text-primary pb-4">Welcome to Softynk</h2>
+                <span class="absolute left-1/2 bottom-0 h-1 w-12 -translate-x-1/2 bg-primary"></span>
+            </div>
+
+            <div class="mb-8">
+                <div class="mx-auto max-w-3xl text-center">
+                    <p class="text-lg md:text-xl">
+                        We are a professional software development team focused on delivering impactful digital
+                        solutions,
+                        including websites, apps, and tools that solve real-world problems. Our approach centers on
+                        understanding
+                        your goals, designing user-friendly experiences, and leveraging data to continuously improve our
+                        products,
+                        ensuring they meet and exceed your expectations.
+
+                    </p>
+                    <a href="#contact"
+                        class="mt-4 inline-block rounded-full border-2 border-primary px-6 py-2 font-semibold text-primary hover:bg-primary hover:text-white transition">Read
+                        More</a>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-primary text-white p-8 text-center rounded">
+                    <i class="fa-solid fa-history text-5xl mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-2">Our Story</h3>
+                    <p>Started as a small freelance crew, we’ve grown into a full-service studio delivering end-to-end
+                        software for startups and SMBs.</p>
+                </div>
+                <div class="bg-dark text-white p-8 text-center rounded">
+                    <i class="fa-solid fa-bullseye text-5xl mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-2">Our Mission</h3>
+                    <p>Ship clean, maintainable software that’s delightful to use—and measurable in outcomes like
+                        conversion, retention, and ROI.</p>
+                </div>
+                <div class="bg-primary text-white p-8 text-center rounded">
+                    <i class="fa-solid fa-eye text-5xl mb-4"></i>
+                    <h3 class="text-2xl font-semibold mb-2">Our Vision</h3>
+                    <p>Empower businesses across Bangladesh and beyond with world-class digital experiences at an
+                        honest, transparent cost.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-16 md:py-24">
+        <div class="mx-auto max-w-7xl px-4">
+            <div class="relative mx-auto mb-8 max-w-3xl text-center">
+                <h2 class="text-3xl md:text-[35px] font-bold text-primary pb-4">Our Services</h2>
+                <span class="absolute left-1/2 bottom-0 h-1 w-12 -translate-x-1/2 bg-primary"></span>
+                <p class="mt-6">From idea to launch, we design, develop, and maintain products that are fast, secure,
+                    and easy to scale.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="group relative rounded-[80px_5px_5px_80px] bg-[#f1f1f1] h-20 overflow-hidden shadow-soft">
+                    <div
+                        class="absolute inset-0 -translate-x-full group-hover:translate-x-0 transition-transform duration-300 bg-primary/95 text-white p-4 pl-8 text-sm leading-6 flex items-center">
+                        Conversion-focused UI/UX, responsive layouts, and blazing performance.
+                    </div>
+                    <div class="relative h-full pl-24 flex items-center">
+                        <div
+                            class="absolute left-4 top-1/2 -translate-y-1/2 h-16 w-16 rounded-full border-4 border-primary flex items-center justify-center text-primary text-3xl">
+                            <i class="fa-solid fa-tv"></i></div>
+                        <h3 class="text-primary font-semibold uppercase">Web Design</h3>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-[80px_5px_5px_80px] bg-[#f1f1f1] h-20 overflow-hidden shadow-soft">
+                    <div
+                        class="absolute inset-0 -translate-x-full group-hover:translate-x-0 transition-transform duration-300 bg-primary/95 text-white p-4 pl-8 text-sm leading-6 flex items-center">
+                        Modern stacks (Node/FastAPI), REST/GraphQL APIs, CI/CD, and testing.
+                    </div>
+                    <div class="relative h-full pl-24 flex items-center">
+                        <div
+                            class="absolute left-4 top-1/2 -translate-y-1/2 h-16 w-16 rounded-full border-4 border-primary flex items-center justify-center text-primary text-3xl">
+                            <i class="fa-solid fa-laptop"></i></div>
+                        <h3 class="text-primary font-semibold uppercase">Web Development</h3>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-[80px_5px_5px_80px] bg-[#f1f1f1] h-20 overflow-hidden shadow-soft">
+                    <div
+                        class="absolute inset-0 -translate-x-full group-hover:translate-x-0 transition-transform duration-300 bg-primary/95 text-white p-4 pl-8 text-sm leading-6 flex items-center">
+                        Custom themes/components that are lightweight, editable, and SEO-ready.
+                    </div>
+                    <div class="relative h-full pl-24 flex items-center">
+                        <div
+                            class="absolute left-4 top-1/2 -translate-y-1/2 h-16 w-16 rounded-full border-4 border-primary flex items-center justify-center text-primary text-3xl">
+                            <i class="fa-solid fa-gear"></i></div>
+                        <h3 class="text-primary font-semibold uppercase">Theme Development</h3>
+                    </div>
+                </div>
+
+
+                <div class="group relative rounded-[80px_5px_5px_80px] bg-[#f1f1f1] h-20 overflow-hidden shadow-soft">
+                    <div
+                        class="absolute inset-0 -translate-x-full group-hover:translate-x-0 transition-transform duration-300 bg-primary/95 text-white p-4 pl-8 text-sm leading-6 flex items-center">
+                        Flutter apps with secure auth, push notifications, payments, and analytics.
+                    </div>
+                    <div class="relative h-full pl-24 flex items-center">
+                        <div
+                            class="absolute left-4 top-1/2 -translate-y-1/2 h-16 w-16 rounded-full border-4 border-primary flex items-center justify-center text-primary text-3xl">
+                            <i class="fa-brands fa-android"></i></div>
+                        <h3 class="text-primary font-semibold uppercase">Mobile Apps Development</h3>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-[80px_5px_5px_80px] bg-[#f1f1f1] h-20 overflow-hidden shadow-soft">
+                    <div
+                        class="absolute inset-0 -translate-x-full group-hover:translate-x-0 transition-transform duration-300 bg-primary/95 text-white p-4 pl-8 text-sm leading-6 flex items-center">
+                        Cross-platform desktop apps (Windows/macOS) for internal tools and POS.
+                    </div>
+                    <div class="relative h-full pl-24 flex items-center">
+                        <div
+                            class="absolute left-4 top-1/2 -translate-y-1/2 h-16 w-16 rounded-full border-4 border-primary flex items-center justify-center text-primary text-3xl">
+                            <i class="fa-solid fa-tv"></i></div>
+                        <h3 class="text-primary font-semibold uppercase">Desktop Application</h3>
+                    </div>
+                </div>
+
+
+                <div class="group relative rounded-[80px_5px_5px_80px] bg-[#f1f1f1] h-20 overflow-hidden shadow-soft">
+                    <div
+                        class="absolute inset-0 -translate-x-full group-hover:translate-x-0 transition-transform duration-300 bg-primary/95 text-white p-4 pl-8 text-sm leading-6 flex items-center">
+                        SLA-backed support, cloud deployments, backups, and monitoring.
+                    </div>
+                    <div class="relative h-full pl-24 flex items-center">
+                        <div
+                            class="absolute left-4 top-1/2 -translate-y-1/2 h-16 w-16 rounded-full border-4 border-primary flex items-center justify-center text-primary text-3xl">
+                            <i class="fa-solid fa-phone"></i></div>
+                        <h3 class="text-primary font-semibold uppercase">Support & IT</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Counters -->
+    <section id="counters" class="bg-primary text-white py-16">
+        <div class="mx-auto max-w-7xl px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="space-y-3">
+                    <div class="inline-flex h-20 w-20 items-center justify-center rounded-full border-2 text-4xl"><i
+                            class="fa-solid fa-calendar"></i></div>
+                    <div class="text-6xl font-extrabold"><span data-count="3">0</span><span
+                            class="text-3xl align-super">+</span></div>
+                    <h4 class="uppercase font-medium">Years of Experience</h4>
+                </div>
+                <div class="space-y-3">
+                    <div class="inline-flex h-20 w-20 items-center justify-center rounded-full border-2 text-4xl"><i
+                            class="fa-solid fa-check"></i></div>
+                    <div class="text-6xl font-extrabold"><span data-count="30">0</span><span
+                            class="text-3xl align-super">+</span></div>
+                    <h4 class="uppercase font-medium">Completed Projects</h4>
+                </div>
+                <div class="space-y-3">
+                    <div class="inline-flex h-20 w-20 items-center justify-center rounded-full border-2 text-4xl"><i
+                            class="fa-solid fa-users"></i></div>
+                    <div class="text-6xl font-extrabold"><span data-count="30">0</span><span
+                            class="text-3xl align-super">+</span></div>
+                    <h4 class="uppercase font-medium">Total Clients</h4>
+                </div>
+                <div class="space-y-3">
+                    <div class="inline-flex h-20 w-20 items-center justify-center rounded-full border-2 text-4xl"><i
+                            class="fa-solid fa-heart"></i></div>
+                    <div class="text-6xl font-extrabold"><span data-count="">0</span><span
+                            class="text-3xl align-super">+</span></div>
+                    <h4 class="uppercase font-medium">Awards Won</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="counters" class="bg-primary text-white py-16">
+
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="py-16">
+        <div class="mx-auto max-w-7xl px-4">
+            <div class="relative mx-auto mb-8 max-w-3xl text-center">
+                <h3 class="text-3xl md:text-[35px] font-bold text-primary pb-4">Our Portfolio</h3>
+                <span class="absolute left-1/2 bottom-0 h-1 w-12 -translate-x-1/2 bg-primary"></span>
+                <p class="mt-6">A snapshot of recent launches—from eCommerce and booking systems to content platforms
+                    and internal tools.</p>
+            </div>
+
+            <div class="mb-8 text-center">
+                <div class="inline-flex flex-wrap items-center justify-center gap-3">
+                    <button class="pf-btn px-5 py-2 text-primary font-semibold uppercase relative"
+                        data-filter="*">All</button>
+                    <button class="pf-btn px-5 py-2 text-primary font-semibold uppercase" data-filter="web-dev">Web
+                        Development</button>
+                    <button class="pf-btn px-5 py-2 text-primary font-semibold uppercase" data-filter="game-dev">Desktop
+                        Development</button>
+                    <button class="pf-btn px-5 py-2 text-primary font-semibold uppercase" data-filter="app-dev">Mobile
+                        Development</button>
+                </div>
+            </div>
+
+            <div id="pfGrid" class="grid md:grid-cols-3 sm:grid-cols-2 gap-6">
+                <figure class="group relative overflow-hidden rounded bg-primary pf-item" data-cat="web-dev">
+                    <img src="img/portfolio-1.jpg"
+                        class="h-64 w-full object-cover transition group-hover:opacity-30 group-hover:scale-110"
+                        alt="eCommerce storefront" />
+                    <a href="img/portfolio-1.jpg"
+                        class="absolute left-1/2 top-1/3 -translate-x-[calc(50%+28px)] opacity-0 group-hover:opacity-100 transition bg-white h-12 w-12 rounded-full flex items-center justify-center text-2xl"><i
+                            class="fa-solid fa-eye"></i></a>
+                    <a href="#"
+                        class="absolute right-1/2 top-1/3 translate-x-[calc(50%+28px)] opacity-0 group-hover:opacity-100 transition bg-white h-12 w-12 rounded-full flex items-center justify-center text-2xl"><i
+                            class="fa-solid fa-link"></i></a>
+                    <figcaption
+                        class="absolute inset-x-0 bottom-0 translate-y-full group-hover:translate-y-0 transition text-white p-4 text-center">
+                        <h4 class="text-lg font-semibold">E-commerce Storefront <span
+                                class="block text-xs font-light uppercase mt-1">Web Development</span></h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="group relative overflow-hidden rounded bg-primary pf-item" data-cat="web-dev">
+                    <img src="img/portfolio-2.jpg"
+                        class="h-64 w-full object-cover transition group-hover:opacity-30 group-hover:scale-110"
+                        alt="SaaS marketing site" />
+                    <a href="img/portfolio-2.jpg"
+                        class="absolute left-1/2 top-1/3 -translate-x-[calc(50%+28px)] opacity-0 group-hover:opacity-100 transition bg-white h-12 w-12 rounded-full flex items-center justify-center text-2xl"><i
+                            class="fa-solid fa-eye"></i></a>
+                    <a href="#"
+                        class="absolute right-1/2 top-1/3 translate-x-[calc(50%+28px)] opacity-0 group-hover:opacity-100 transition bg-white h-12 w-12 rounded-full flex items-center justify-center text-2xl"><i
+                            class="fa-solid fa-link"></i></a>
+                    <figcaption
+                        class="absolute inset-x-0 bottom-0 translate-y-full group-hover:translate-y-0 transition text-white p-4 text-center">
+                        <h4 class="text-lg font-semibold">SaaS Marketing Website <span
+                                class="block text-xs font-light uppercase mt-1">Web Development</span></h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="group relative overflow-hidden rounded bg-primary pf-item" data-cat="game-dev">
+                    <img src="img/portfolio-3.jpg"
+                        class="h-64 w-full object-cover transition group-hover:opacity-30 group-hover:scale-110"
+                        alt="Mobile casual game" />
+                    <a href="img/portfolio-3.jpg"
+                        class="absolute left-1/2 top-1/3 -translate-x-[calc(50%+28px)] opacity-0 group-hover:opacity-100 transition bg-white h-12 w-12 rounded-full flex items-center justify-center text-2xl"><i
+                            class="fa-solid fa-eye"></i></a>
+                    <a href="#"
+                        class="absolute right-1/2 top-1/3 translate-x-[calc(50%+28px)] opacity-0 group-hover:opacity-100 transition bg-white h-12 w-12 rounded-full flex items-center justify-center text-2xl"><i
+                            class="fa-solid fa-link"></i></a>
+                    <figcaption
+                        class="absolute inset-x-0 bottom-0 translate-y-full group-hover:translate-y-0 transition text-white p-4 text-center">
+                        <h4 class="text-lg font-semibold">Casual Puzzle Game <span
+                                class="block text-xs font-light uppercase mt-1">Desktop Development</span></h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="group relative overflow-hidden rounded bg-primary pf-item" data-cat="game-dev">
+                    <img src="img/portfolio-4.jpg"
+                        class="h-64 w-full object-cover transition group-hover:opacity-30 group-hover:scale-110"
+                        alt="3D prototype" />
+                    <a href="img/portfolio-4.jpg"
+                        class="absolute left-1/2 top-1/3 -translate-x-[calc(50%+28px)] opacity-0 group-hover:opacity-100 transition bg-white h-12 w-12 rounded-full flex items-center justify-center text-2xl"><i
+                            class="fa-solid fa-eye"></i></a>
+                    <a href="#"
+                        class="absolute right-1/2 top-1/3 translate-x-[calc(50%+28px)] opacity-0 group-hover:opacity-100 transition bg-white h-12 w-12 rounded-full flex items-center justify-center text-2xl"><i
+                            class="fa-solid fa-link"></i></a>
+                    <figcaption
+                        class="absolute inset-x-0 bottom-0 translate-y-full group-hover:translate-y-0 transition text-white p-4 text-center">
+                        <h4 class="text-lg font-semibold">3D Gameplay Prototype <span
+                                class="block text-xs font-light uppercase mt-1">Desktop Development</span></h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="group relative overflow-hidden rounded bg-primary pf-item" data-cat="app-dev">
+                    <img src="img/portfolio-5.jpg"
+                        class="h-64 w-full object-cover transition group-hover:opacity-30 group-hover:scale-110"
+                        alt="Food delivery app" />
+                    <a href="img/portfolio-5.jpg"
+                        class="absolute left-1/2 top-1/3 -translate-x-[calc(50%+28px)] opacity-0 group-hover:opacity-100 transition bg-white h-12 w-12 rounded-full flex items-center justify-center text-2xl"><i
+                            class="fa-solid fa-eye"></i></a>
+                    <a href="#"
+                        class="absolute right-1/2 top-1/3 translate-x-[calc(50%+28px)] opacity-0 group-hover:opacity-100 transition bg-white h-12 w-12 rounded-full flex items-center justify-center text-2xl"><i
+                            class="fa-solid fa-link"></i></a>
+                    <figcaption
+                        class="absolute inset-x-0 bottom-0 translate-y-full group-hover:translate-y-0 transition text-white p-4 text-center">
+                        <h4 class="text-lg font-semibold">Food Delivery App <span
+                                class="block text-xs font-light uppercase mt-1">Mobile Development</span></h4>
+                    </figcaption>
+                </figure>
+
+                <figure class="group relative overflow-hidden rounded bg-primary pf-item" data-cat="app-dev">
+                    <img src="img/portfolio-6.jpg"
+                        class="h-64 w-full object-cover transition group-hover:opacity-30 group-hover:scale-110"
+                        alt="Ride sharing app" />
+                    <a href="img/portfolio-6.jpg"
+                        class="absolute left-1/2 top-1/3 -translate-x-[calc(50%+28px)] opacity-0 group-hover:opacity-100 transition bg-white h-12 w-12 rounded-full flex items-center justify-center text-2xl"><i
+                            class="fa-solid fa-eye"></i></a>
+                    <a href="#"
+                        class="absolute right-1/2 top-1/3 translate-x-[calc(50%+28px)] opacity-0 group-hover:opacity-100 transition bg-white h-12 w-12 rounded-full flex items-center justify-center text-2xl"><i
+                            class="fa-solid fa-link"></i></a>
+                    <figcaption
+                        class="absolute inset-x-0 bottom-0 translate-y-full group-hover:translate-y-0 transition text-white p-4 text-center">
+                        <h4 class="text-lg font-semibold">Student Ride-Sharing App <span
+                                class="block text-xs font-light uppercase mt-1">Mobile Development</span></h4>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="bg-primary py-16">
+        <div class="mx-auto max-w-3xl px-4">
+            <div class="relative overflow-hidden">
+                <div id="tmTrack" class="flex transition-transform duration-500">
+                    <div class="min-w-full flex items-center gap-4">
+                        <img src="img/Md Abdul Hai Fahim's Pic.png" alt="Client portrait"
+                            class="h-36 w-36 object-cover rounded-l-[150px] rounded-r-none border-4 border-white/30" />
+                        <div class="text-white">
+                            <h3 class="text-lg font-semibold tracking-wide">Md Abdul Hai Fahim</h3>
+                            <h4 class="text-sm italic font-light relative pb-2">Co-Founder<span
+                                    class="absolute left-0 bottom-0 block h-0.5 w-12 bg-white/30"></span></h4>
+                            <p class="mt-2">“Softynk rebuilt our storefront and checkout. Page speed doubled and
+                                conversion is up 27% in three months.”</p>
+                        </div>
+                    </div>
+
+                    <div class="min-w-full flex items-center gap-4">
+                        <img src="img/testimonial-2.jpg" alt="Client portrait"
+                            class="h-36 w-36 object-cover rounded-l-[150px] rounded-r-none border-4 border-white/30" />
+                        <div class="text-white">
+                            <h3 class="text-lg font-semibold tracking-wide">Shafayet Hossain</h3>
+                            <h4 class="text-sm italic font-light relative pb-2">Co-Founder<span
+                                    class="absolute left-0 bottom-0 block h-0.5 w-12 bg-white/30"></span></h4>
+                            <p class="mt-2">“Reliable team, clean code, painless handover. Their CI/CD setup cut our
+                                release time from days to hours.”</p>
+                        </div>
+                    </div>
+
+                    <div class="min-w-full flex items-center gap-4">
+                        <img src="img/testimonial-3.jpg" alt="Client portrait"
+                            class="h-36 w-36 object-cover rounded-l-[150px] rounded-r-none border-4 border-white/30" />
+                        <div class="text-white">
+                            <h3 class="text-lg font-semibold tracking-wide">Ariful Islam Masum</h3>
+                            <h4 class="text-sm italic font-light relative pb-2">Co-Founder<span
+                                    class="absolute left-0 bottom-0 block h-0.5 w-12 bg-white/30"></span></h4>
+                            <p class="mt-2">“Our Flutter app shipped on time with analytics, payments, and push. Users
+                                love the UI—they nailed it.”</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-6 flex justify-center gap-3">
+                    <button class="tm-dot h-3 w-3 rounded-full bg-white/30 data-[active=true]:bg-white"
+                        data-index="0"></button>
+                    <button class="tm-dot h-3 w-3 rounded-full bg-white/30 data-[active=true]:bg-white"
+                        data-index="1"></button>
+                    <button class="tm-dot h-3 w-3 rounded-full bg-white/30 data-[active=true]:bg-white"
+                        data-index="2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact" class="py-16 bg-white flex justify-center">
+        <div class="w-full max-w-3xl px-6 text-center">
+            <!-- Heading -->
+            <h3 class="text-3xl md:text-[35px] font-bold text-primary pb-4">Contact Us</h3>
+            <span class="block mx-auto h-1 w-12 bg-primary mb-6"></span>
+            <p class="mb-10 text-gray-600">
+                Have a project in mind? Tell us your goals and timeline — we’ll reply with a plan, estimate,
+                and the next steps.
+            </p>
+
+            <!-- Contact Form -->
+            <form class="space-y-4 mx-auto max-w-xl">
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Your Name"
+                        class="w-full rounded-3xl border-2 border-primary px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary" />
+                    <input type="email" placeholder="Your Email"
+                        class="w-full rounded-3xl border-2 border-primary px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary" />
+                </div>
+
+                <input type="text" placeholder="Project / Subject"
+                    class="w-full rounded-3xl border-2 border-primary px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary" />
+
+                <textarea rows="5" placeholder="Briefly describe your project or problem…"
+                    class="w-full rounded-3xl border-2 border-primary px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+
+                <button type="submit"
+                    class="rounded-3xl border-2 border-primary px-6 py-2 font-semibold text-primary hover:bg-primary hover:text-white transition">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+
+    <footer id="footer" class="bg-dark text-gray-300">
+        <!-- Top -->
+        <div class="mx-auto max-w-7xl px-6 py-16">
+            <div class="grid gap-12 lg:grid-cols-12">
+                <!-- Contact / Map -->
+                <div class="lg:col-span-5">
+                    <div class="rounded-xl bg-[#1b1b1b] p-4 shadow-soft">
+                        <!-- Map (image placeholder; replace with your embed if you like) -->
+                        <img src="img/map.jpg" alt="Softynk office location on map" class="w-full rounded-lg mb-4" />
+                        <ul class="space-y-3 text-base">
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-location-dot text-primary mr-3 mt-1.5"></i>
+                                <span> Patuakhali Science Technology University, Bangladesh</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-envelope text-primary mr-3 mt-1.5"></i>
+                                <a href="mailto:hello@softynk.com"
+                                    class="hover:text-white transition">hello@softynk.com</a>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fa-solid fa-phone text-primary mr-3 mt-1.5"></i>
+                                <a href="tel:+8801XXXXXXXXX" class="hover:text-white transition">+880 1XXX-XXXXXX</a>
+                            </li>
+                        </ul>
+
+                        <!-- Socials -->
+                        <div class="mt-5 flex flex-wrap gap-3" aria-label="Social links">
+                            <a href="#"
+                                class="group h-10 w-10 rounded-full border-2 border-primary flex items-center justify-center transition hover:bg-primary"
+                                aria-label="Twitter / X">
+                                <i class="fa-brands fa-x-twitter text-primary transition group-hover:text-white"></i>
+                            </a>
+                            <a href="#"
+                                class="group h-10 w-10 rounded-full border-2 border-primary flex items-center justify-center transition hover:bg-primary"
+                                aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f text-primary transition group-hover:text-white"></i>
+                            </a>
+                            <a href="#"
+                                class="group h-10 w-10 rounded-full border-2 border-primary flex items-center justify-center transition hover:bg-primary"
+                                aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in text-primary transition group-hover:text-white"></i>
+                            </a>
+                            <a href="#"
+                                class="group h-10 w-10 rounded-full border-2 border-primary flex items-center justify-center transition hover:bg-primary"
+                                aria-label="Instagram">
+                                <i class="fa-brands fa-instagram text-primary transition group-hover:text-white"></i>
+                            </a>
+                            <a href="#"
+                                class="group h-10 w-10 rounded-full border-2 border-primary flex items-center justify-center transition hover:bg-primary"
+                                aria-label="YouTube">
+                                <i class="fa-brands fa-youtube text-primary transition group-hover:text-white"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Brand / Links -->
+                <div class="lg:col-span-7 grid gap-10 md:grid-cols-3">
+                    <!-- Brand -->
+                    <div class="md:col-span-3 lg:col-span-1">
+                        <a href="#header-carousel" class="inline-block">
+                            <span class="text-2xl font-extrabold tracking-widest text-white">ＳＯＦＴＹＮＫ</span>
+                        </a>
+                        <p class="mt-3 text-sm/6 text-gray-400">
+                            We design and build fast, secure digital products—websites, mobile apps, and custom
+                            software.
+                        </p>
+                        <div class="mt-4 h-1 w-12 bg-primary rounded"></div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <nav class="space-y-3" aria-label="Quick links">
+                        <h4 class="text-white font-semibold">Company</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#about" class="hover:text-white transition">About</a></li>
+                            <li><a href="#services" class="hover:text-white transition">Services</a></li>
+                            <li><a href="#portfolio" class="hover:text-white transition">Portfolio</a></li>
+                            <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+                        </ul>
+                    </nav>
+
+                    <!-- Services Links -->
+                    <nav class="space-y-3" aria-label="Services">
+                        <h4 class="text-white font-semibold">Services</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#services" class="hover:text-white transition">Web Design</a></li>
+                            <li><a href="#services" class="hover:text-white transition">Web Development</a></li>
+                            <li><a href="#services" class="hover:text-white transition">Mobile Apps</a></li>
+                            <li><a href="#services" class="hover:text-white transition">Support &amp; IT</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="border-t border-white/10">
+            <div class="mx-auto max-w-7xl px-6 py-6">
+                <div class="flex flex-col gap-3 md:flex-row md:items-center md:justify-between text-sm">
+                    <p>&copy; <span class="text-white font-semibold">Softynk</span>. All rights reserved.</p>
+                    <p>Built with <span class="text-red-500">❤</span> by <a href="#"
+                            class="font-semibold text-white hover:underline">Softynk Team</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Back to top -->
+    <a id="backTop" href="#"
+        class="fixed bottom-4 right-4 hidden h-11 w-11 rounded-full bg-primary text-white shadow-soft items-center justify-center">
+        <i class="fa-solid fa-chevron-up"></i>
+    </a>
+
+    <!-- JS (unchanged) -->
+    <script>
+        const header = document.getElementById('header');
+        const backTop = document.getElementById('backTop');
+        const onScroll = () => {
+            const scrolled = window.scrollY > 10;
+            header.classList.toggle('bg-primary/90', scrolled);
+            header.classList.toggle('backdrop-blur', scrolled);
+            backTop.classList.toggle('hidden', window.scrollY < 400);
+            backTop.classList.toggle('flex', window.scrollY >= 400);
+        };
+        document.addEventListener('scroll', onScroll); onScroll();
+
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileNav = document.getElementById('mobileNav');
+        function toggleMobile() { mobileNav.classList.toggle('translate-x-full'); }
+        menuBtn.addEventListener('click', toggleMobile);
+        mobileNav.addEventListener('click', (e) => { if (e.target === mobileNav) toggleMobile(); });
+
+        const slides = Array.from(document.querySelectorAll('#heroTrack [data-slide]'));
+        const dots = Array.from(document.querySelectorAll('[data-dot]'));
+        let current = 0, timer;
+        function showSlide(i) {
+            slides.forEach((el, idx) => { el.style.opacity = idx === i ? '1' : '0'; el.style.zIndex = idx === i ? '1' : '0'; el.setAttribute('aria-hidden', idx === i ? 'false' : 'true'); });
+            dots.forEach((d, idx) => d.dataset.active = (idx === i));
+            current = i;
+        }
+        function nextSlide() { showSlide((current + 1) % slides.length); }
+        function prevSlide() { showSlide((current - 1 + slides.length) % slides.length); }
+        document.getElementById('nextHero').addEventListener('click', () => { nextSlide(); resetAuto(); });
+        document.getElementById('prevHero').addEventListener('click', () => { prevSlide(); resetAuto(); });
+        dots.forEach((d, i) => d.addEventListener('click', () => { showSlide(i); resetAuto(); }));
+        function auto() { timer = setInterval(nextSlide, 6000); }
+        function resetAuto() { clearInterval(timer); auto(); }
+        showSlide(0); auto();
+
+        const pfBtns = document.querySelectorAll('.pf-btn');
+        const pfItems = document.querySelectorAll('.pf-item');
+        pfBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const f = btn.dataset.filter;
+                pfBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                pfItems.forEach(it => {
+                    const ok = f === '*' || it.dataset.cat === f;
+                    it.classList.toggle('hidden', !ok);
+                });
+            });
+        });
+
+        const nums = document.querySelectorAll('[data-count]');
+        let counted = false;
+        function inView(el) { const r = el.getBoundingClientRect(); return r.top < window.innerHeight && r.bottom > 0; }
+        function runCounters() {
+            if (counted) return;
+            if ([...nums].every(inView)) {
+                counted = true;
+                nums.forEach(el => {
+                    const end = +el.dataset.count;
+                    let cur = 0;
+                    const step = Math.max(1, Math.floor(end / 80));
+                    const t = setInterval(() => {
+                        cur += step;
+                        if (cur >= end) { cur = end; clearInterval(t); }
+                        el.textContent = cur.toString();
+                    }, 20);
+                });
+            }
+        }
+        document.addEventListener('scroll', runCounters); runCounters();
+
+        const tmTrack = document.getElementById('tmTrack');
+        const tmDots = document.querySelectorAll('.tm-dot');
+        let tmIndex = 0;
+        function tmShow(i) {
+            tmIndex = i;
+            tmTrack.style.transform = `translateX(-${i * 100}%)`;
+            tmDots.forEach((d, idx) => d.dataset.active = (idx === i));
+        }
+        tmDots.forEach((d, i) => d.addEventListener('click', () => tmShow(i)));
+        setInterval(() => tmShow((tmIndex + 1) % 3), 5000);
+        tmShow(0);
+    </script>
+</body>
+
+</html>
